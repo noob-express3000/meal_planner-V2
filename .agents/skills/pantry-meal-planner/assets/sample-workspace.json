@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "recipe-chickpea-bowl",
+      "name": "Chickpea Rice Bowl",
+      "servings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 20,
+      "tags": ["vegetarian", "quick", "meal-prep"],
+      "ingredients": [
+        { "name": "Rice", "quantity": 200, "unit": "g" },
+        { "name": "Chickpeas", "quantity": 400, "unit": "g" },
+        { "name": "Olive oil", "quantity": 2, "unit": "tbsp" },
+        { "name": "Lemon", "quantity": 1, "unit": "" },
+        { "name": "Salt", "quantity": null, "unit": "" }
+      ],
+      "instructions": [
+        "Rinse and cook the rice according to package directions.",
+        "Warm the chickpeas in olive oil with a pinch of salt.",
+        "Serve chickpeas over rice with squeezed lemon juice."
+      ],
+      "createdAt": "2026-12-28T09:00:00.000Z",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "id": "recipe-oat-porridge",
+      "name": "Warm Oat Porridge",
+      "servings": 2,
+      "prepMinutes": 5,
+      "cookMinutes": 10,
+      "tags": ["breakfast", "quick"],
+      "ingredients": [
+        { "name": "Rolled oats", "quantity": 120, "unit": "g" },
+        { "name": "Milk", "quantity": 2, "unit": "cup" },
+        { "name": "Honey", "quantity": 1, "unit": "tbsp" }
+      ],
+      "instructions": [
+        "Combine oats and milk in a small saucepan.",
+        "Simmer gently until thickened, stirring occasionally.",
+        "Top with honey and serve warm."
+      ],
+      "createdAt": "2026-12-28T09:00:00.000Z",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "id": "recipe-bean-tacos",
+      "name": "Simple Black Bean Wraps",
+      "servings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 10,
+      "tags": ["quick", "budget"],
+      "ingredients": [
+        { "name": "Black beans", "quantity": 350, "unit": "g" },
+        { "name": "Tortillas", "quantity": 4, "unit": "item" },
+        { "name": "Olive oil", "quantity": 1, "unit": "tbsp" },
+        { "name": "Lemon", "quantity": 1, "unit": "" }
+      ],
+      "instructions": [
+        "Saute drained black beans in olive oil until hot.",
+        "Mash lightly and finish with lemon juice.",
+        "Divide among warm tortillas and fold."
+      ],
+      "createdAt": "2026-12-28T09:00:00.000Z",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-mon-breakfast",
+      "date": "2026-12-28",
+      "mealType": "breakfast",
+      "recipeId": "recipe-oat-porridge",
+      "servings": 2,
+      "updatedAt": "2026-12-28T09:05:00.000Z"
+    },
+    {
+      "id": "plan-mon-dinner",
+      "date": "2026-12-28",
+      "mealType": "dinner",
+      "recipeId": "recipe-chickpea-bowl",
+      "servings": 4,
+      "updatedAt": "2026-12-28T09:05:00.000Z"
+    },
+    {
+      "id": "plan-tue-dinner",
+      "date": "2026-12-29",
+      "mealType": "dinner",
+      "recipeId": "recipe-bean-tacos",
+      "servings": 3,
+      "updatedAt": "2026-12-28T09:05:00.000Z"
+    }
+  ],
+  "pantry": [
+    {
+      "key": "rice|g",
+      "name": "Rice",
+      "quantity": 150,
+      "unit": "g",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "key": "chickpeas|g",
+      "name": "Chickpeas",
+      "quantity": 200,
+      "unit": "g",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "key": "lemon|",
+      "name": "Lemon",
+      "quantity": 1,
+      "unit": "",
+      "updatedAt": "2026-12-28T09:00:00.000Z"
+    }
+  ],
+  "preferences": {
+    "version": 1,
+    "householdSize": 2,
+    "dietaryRestrictions": ["vegetarian"],
+    "allergies": [],
+    "dislikes": ["olives"],
+    "budget": { "amount": 50, "currency": "USD" },
+    "equipment": ["stove"],
+    "maxCookMinutes": 35,
+    "goals": ["low cost", "meal prep"],
+    "updatedAt": "2026-12-28T09:00:00.000Z"
+  },
+  "sources": {
+    "version": 1,
+    "sources": [
+      {
+        "id": "source-sample-bowl",
+        "title": "Sample Chickpea Bowl Reference",
+        "url": "https://example.test/chickpea-bowl",
+        "type": "article",
+        "provider": "example.test",
+        "note": "Synthetic sample recipe reference.",
+        "recipeId": "recipe-chickpea-bowl",
+        "createdAt": "2026-12-28T09:00:00.000Z",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      }
+    ]
+  },
+  "pricing": {
+    "location": "Sample City",
+    "preferredStores": ["Corner Market"],
+    "currency": "USD",
+    "quotes": [
+      {
+        "id": "quote-rice-a",
+        "ingredient": "Rice",
+        "packageQuantity": 1,
+        "packageUnit": "kg",
+        "price": 3.5,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/rice-1kg",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-chickpeas-a",
+        "ingredient": "Chickpeas",
+        "packageQuantity": 400,
+        "packageUnit": "g",
+        "price": 1.6,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "Weekly special",
+        "validUntil": "2027-01-31",
+        "sourceUrl": "https://example.test/chickpeas-400g",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-chickpeas-other",
+        "ingredient": "Chickpeas",
+        "packageQuantity": 400,
+        "packageUnit": "g",
+        "price": 1.2,
+        "store": "Warehouse Grocer",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/chickpeas-other",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-black-beans",
+        "ingredient": "Black beans",
+        "packageQuantity": 400,
+        "packageUnit": "g",
+        "price": 1.4,
+        "store": "Warehouse Grocer",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/black-beans-400g",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-milk",
+        "ingredient": "Milk",
+        "packageQuantity": 1,
+        "packageUnit": "l",
+        "price": 1.9,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/milk-1l",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-olive-oil",
+        "ingredient": "Olive oil",
+        "packageQuantity": 250,
+        "packageUnit": "ml",
+        "price": 5.5,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/olive-oil-250ml",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-lemon",
+        "ingredient": "Lemon",
+        "packageQuantity": 1,
+        "packageUnit": "each",
+        "price": 0.6,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/lemon",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-tortillas",
+        "ingredient": "Tortillas",
+        "packageQuantity": 8,
+        "packageUnit": "pieces",
+        "price": 2.8,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "",
+        "validUntil": "",
+        "sourceUrl": "https://example.test/tortillas-8",
+        "updatedAt": "2026-12-28T09:00:00.000Z"
+      },
+      {
+        "id": "quote-expired",
+        "ingredient": "Rolled oats",
+        "packageQuantity": 500,
+        "packageUnit": "g",
+        "price": 1.0,
+        "store": "Corner Market",
+        "location": "Sample City",
+        "promotion": "Expired promo",
+        "validUntil": "2025-01-01",
+        "sourceUrl": "https://example.test/oats-old",
+        "updatedAt": "2025-01-01T00:00:00.000Z"
+      }
+    ],
+    "updatedAt": "2026-12-28T09:00:00.000Z"
+  },
+  "createdAt": "2026-12-28T09:00:00.000Z",
+  "updatedAt": "2026-12-28T09:05:00.000Z"
+}

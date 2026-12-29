@@ -1,0 +1,9 @@
+# Generated skill archive
+dist/
+
+# Local Mode B CLI workspace files and atomic temp artifacts
+workspace.json
+*.tmp-*
+
+# OS junk
+.DS_Store

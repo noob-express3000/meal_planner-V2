@@ -24,6 +24,7 @@ jobs:
           node --check sources.js
           node --check preferences.js
           node --check webmcp-status.js
+          node --check .agents/skills/pantry-meal-planner/scripts/planner.mjs
 
       - name: Verify submission surface
         shell: bash
@@ -63,3 +64,6 @@ jobs:
 
       - name: Run state and WebMCP regression checks
         run: node --test tests/*.test.cjs
+
+      - name: Run skill parity checks
+        run: node --test tests/planner-parity.test.mjs

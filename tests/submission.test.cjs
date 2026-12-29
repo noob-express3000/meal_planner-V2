@@ -100,7 +100,8 @@ test('all documented tools register exactly once from the scripts referenced in 
   for (const file of scripts) assert.ok(existsSync(path.join(root, file)));
   const a = await app();
   const readme = readFileSync(path.join(root, 'README.md'), 'utf8');
-  const section = readme.split('## WebMCP')[1].split('## Architecture')[0];
+  const section = readme.split('<summary>25 WebMCP tools</summary>')[1]?.split('</details>')[0];
+  assert.ok(section, 'README must contain the 25 WebMCP tools section');
   const documented = [...section.matchAll(/^- `([a-z_]+)`$/gm)].map((m) => m[1]).sort();
   assert.equal(documented.length, 25);
   assert.deepEqual([...a.registered.keys()].sort(), documented);
